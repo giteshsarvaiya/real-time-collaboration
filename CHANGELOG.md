@@ -1,5 +1,78 @@
 # Changelog
 
+## [0.3.0](https://github.com/giteshsarvaiya/real-time-collaboration/compare/v0.2.0...v0.3.0) (2026-12-12)
+
+
+### ⚠ BREAKING CHANGES
+
+* make the intent-log protocol easier to read ([#200](https://github.com/giteshsarvaiya/real-time-collaboration/issues/200))
+* name the plugin real-time-collaboration to match this repository
+
+### Features
+
+* make the intent-log protocol easier to read ([#200](https://github.com/giteshsarvaiya/real-time-collaboration/issues/200)) ([0299135](https://github.com/giteshsarvaiya/real-time-collaboration/commit/02991359a3d1eb6624d737830e4abe609baa7c84))
+* name the plugin real-time-collaboration to match this repository ([7307f8f](https://github.com/giteshsarvaiya/real-time-collaboration/commit/7307f8f742d683bf5b73b0d1730cc7c96f27d30e))
+* open Playground in a post where two people are already editing ([#189](https://github.com/giteshsarvaiya/real-time-collaboration/issues/189)) ([827bfa7](https://github.com/giteshsarvaiya/real-time-collaboration/commit/827bfa7d88448fb2a178cf8998b2857d966ca145))
+* require the Presence API plugin ([#120](https://github.com/giteshsarvaiya/real-time-collaboration/issues/120)) ([92a2e28](https://github.com/giteshsarvaiya/real-time-collaboration/commit/92a2e2859ee9ed3f408ecf3cc0adeab11f18569a))
+
+
+### Bug Fixes
+
+* clear the Plugin Check errors in the plugin's own code ([#187](https://github.com/giteshsarvaiya/real-time-collaboration/issues/187)) ([3353e01](https://github.com/giteshsarvaiya/real-time-collaboration/commit/3353e01eb2e22abf2f0b7200e889e847133df416))
+* create the scenes folder before the Playground blueprint writes into it ([#202](https://github.com/giteshsarvaiya/real-time-collaboration/issues/202)) ([f3b8483](https://github.com/giteshsarvaiya/real-time-collaboration/commit/f3b8483f5e57ad4f894de6d13ca52a5179bf693a))
+* fill the Playground demo with a Presence Scene ([#198](https://github.com/giteshsarvaiya/real-time-collaboration/issues/198)) ([ee8de15](https://github.com/giteshsarvaiya/real-time-collaboration/commit/ee8de15cfb7c31ccd14ca3d3c14138503f647b70))
+* keep the version sync going when no n.e.x.t placeholder is left ([#188](https://github.com/giteshsarvaiya/real-time-collaboration/issues/188)) ([d32d463](https://github.com/giteshsarvaiya/real-time-collaboration/commit/d32d463a844afc99133938ac21c25247e16b1aae))
+* leave the changelog alone when stamping the release version ([#190](https://github.com/giteshsarvaiya/real-time-collaboration/issues/190)) ([c284343](https://github.com/giteshsarvaiya/real-time-collaboration/commit/c284343f320b05179f2ff4553ae4136446734764))
+* let release-please count from the 0.1.0 release ([#194](https://github.com/giteshsarvaiya/real-time-collaboration/issues/194)) ([7857f6d](https://github.com/giteshsarvaiya/real-time-collaboration/commit/7857f6ddeaa52399177997ec3d15ada6e00d009d))
+* move the caret with the person's own undo and redo ([#201](https://github.com/giteshsarvaiya/real-time-collaboration/issues/201)) ([8a4dab5](https://github.com/giteshsarvaiya/real-time-collaboration/commit/8a4dab5bcdac77d43f0b5aee0766d24b88908ee2))
+
+
+### Documentation
+
+* add an accessibility page ([#192](https://github.com/giteshsarvaiya/real-time-collaboration/issues/192)) ([dfe3bb0](https://github.com/giteshsarvaiya/real-time-collaboration/commit/dfe3bb0a12d6242a4ad784c4872a4664bfcaacfb))
+* add an MCP example for collaborative post editing ([#182](https://github.com/giteshsarvaiya/real-time-collaboration/issues/182)) ([01733fe](https://github.com/giteshsarvaiya/real-time-collaboration/commit/01733fe2489998e71d56639863be24daa9c439c4))
+* bring PORTING.md current — cutover landed, tests moved, subtree pin ([0935e57](https://github.com/giteshsarvaiya/real-time-collaboration/commit/0935e5741a873b736eb0412d2359ac21f8c99a4a))
+* Consolidate and improve documentation ([#162](https://github.com/giteshsarvaiya/real-time-collaboration/issues/162)) ([d26d143](https://github.com/giteshsarvaiya/real-time-collaboration/commit/d26d14367d086f3eb3a755e6555bd3e11e89ae1d))
+* cut the parts of AGENTS.md that repeat other files ([#178](https://github.com/giteshsarvaiya/real-time-collaboration/issues/178)) ([6631b44](https://github.com/giteshsarvaiya/real-time-collaboration/commit/6631b44f680841018586e2b45c25a60aa2778dc2))
+* drop the experimental framing and the manual Presence API step ([#175](https://github.com/giteshsarvaiya/real-time-collaboration/issues/175)) ([a656da0](https://github.com/giteshsarvaiya/real-time-collaboration/commit/a656da036dd8f1b2965dece75abeaf17b1c0d26d))
+* mark client relocation done; defer framework cutover (Option A) ([cac90af](https://github.com/giteshsarvaiya/real-time-collaboration/commit/cac90af480432752e33a3be4262f961bb726bb8c))
+* mark the @wordpress/sync private-API exposure as landed ([46fa75e](https://github.com/giteshsarvaiya/real-time-collaboration/commit/46fa75e8be7ce1f9ce322af3acdfea82fd12761d))
+* note step 3 (collection path through the engine) landed ([614b96d](https://github.com/giteshsarvaiya/real-time-collaboration/commit/614b96d3f08b3f3a4a937fecdffbe16610a85aa3))
+* note the engine-neutral seam (steps 1-2) landed in the framework ([017f2e4](https://github.com/giteshsarvaiya/real-time-collaboration/commit/017f2e46ecf67fa0f2be3cd484c66cce4889a47e))
+* say pull requests run axe-core ([#197](https://github.com/giteshsarvaiya/real-time-collaboration/issues/197)) ([9919d0a](https://github.com/giteshsarvaiya/real-time-collaboration/commit/9919d0a6586a4486cd0c29a476f999d5bfab1da1))
+* say where presence lives now that the Presence API is required ([#151](https://github.com/giteshsarvaiya/real-time-collaboration/issues/151)) ([46fc15e](https://github.com/giteshsarvaiya/real-time-collaboration/commit/46fc15e3dc722aa4d0c3a98b6d94ccb3ba1722e1))
+* step 4a (engine-neutral createSyncManager) landed; scope 4b + design note ([c410f11](https://github.com/giteshsarvaiya/real-time-collaboration/commit/c410f11d50e5c80119b293ae23d91fcb2dae7026))
+* step 4b landed — the plugin owns the full Yjs stack; framework ships no engine ([43bcd76](https://github.com/giteshsarvaiya/real-time-collaboration/commit/43bcd760514404c31be9e330cda5baf0caa3f884))
+* transports relocated too — framework ships neither engines nor transports ([9745515](https://github.com/giteshsarvaiya/real-time-collaboration/commit/97455156569f8388fa14aa75e5b87fd17b5b8899))
+
+
+### Miscellaneous Chores
+
+* remove the Claude-only commands ([#176](https://github.com/giteshsarvaiya/real-time-collaboration/issues/176)) ([6369092](https://github.com/giteshsarvaiya/real-time-collaboration/commit/6369092e17f0d57ccfe46f88b405711eaed3707c))
+* **trunk:** release 0.1.0 ([#177](https://github.com/giteshsarvaiya/real-time-collaboration/issues/177)) ([c0938a8](https://github.com/giteshsarvaiya/real-time-collaboration/commit/c0938a864ea8a4428f5e7f7e851bb0fe227bb334))
+* **trunk:** release 0.1.1 ([#193](https://github.com/giteshsarvaiya/real-time-collaboration/issues/193)) ([3b63eda](https://github.com/giteshsarvaiya/real-time-collaboration/commit/3b63edae66555b32e49c88fe9ce3ef9b507078fd))
+* **trunk:** release 0.2.0 ([#196](https://github.com/giteshsarvaiya/real-time-collaboration/issues/196)) ([4905b29](https://github.com/giteshsarvaiya/real-time-collaboration/commit/4905b29126145686c71385abc3a4506fbc56ead1))
+
+
+### Tests
+
+* scan the conflict card and dialog with axe-core ([#195](https://github.com/giteshsarvaiya/real-time-collaboration/issues/195)) ([8d9628c](https://github.com/giteshsarvaiya/real-time-collaboration/commit/8d9628cf85ba458813bdda8711d1458815baa0d4))
+
+
+### Continuous Integration
+
+* add a CI badge that shows trunk's real result ([#184](https://github.com/giteshsarvaiya/real-time-collaboration/issues/184)) ([20d9237](https://github.com/giteshsarvaiya/real-time-collaboration/commit/20d9237d26de357a0249a84ec0b63dab7cf10170))
+* build a Playground preview for each pull request ([#181](https://github.com/giteshsarvaiya/real-time-collaboration/issues/181)) ([8857e7e](https://github.com/giteshsarvaiya/real-time-collaboration/commit/8857e7e931b788bdeeb64911018fdb5bb6667b28))
+* cache dependencies, the Gutenberg build, and the Playwright browser ([#156](https://github.com/giteshsarvaiya/real-time-collaboration/issues/156)) ([5369468](https://github.com/giteshsarvaiya/real-time-collaboration/commit/53694680227174e418ff6136c8db4c6850363172))
+* credit contributors with props-bot's Co-authored-by lines ([#180](https://github.com/giteshsarvaiya/real-time-collaboration/issues/180)) ([9682f95](https://github.com/giteshsarvaiya/real-time-collaboration/commit/9682f95c3090002c5ce9df9ab18b977ee4f6fccf))
+* drop the Presence API note from the Playground comment ([#185](https://github.com/giteshsarvaiya/real-time-collaboration/issues/185)) ([8985f98](https://github.com/giteshsarvaiya/real-time-collaboration/commit/8985f98b908aea603c1d5ce0989821d6e1b7bbb8))
+* keep the release version out of the milestone script ([#179](https://github.com/giteshsarvaiya/real-time-collaboration/issues/179)) ([3c81c10](https://github.com/giteshsarvaiya/real-time-collaboration/commit/3c81c104ccad36c503c5ffffc6e49207c3be154c))
+* list every commit type in the changelog ([#186](https://github.com/giteshsarvaiya/real-time-collaboration/issues/186)) ([e269138](https://github.com/giteshsarvaiya/real-time-collaboration/commit/e269138fcb38b17c26970e7e3ac47611abac0887))
+* list readme contributors in the order they first contributed ([#183](https://github.com/giteshsarvaiya/real-time-collaboration/issues/183)) ([c89ed94](https://github.com/giteshsarvaiya/real-time-collaboration/commit/c89ed94627763afbb2548f5842f6a5161d6a6bce))
+* release with release-please ([#174](https://github.com/giteshsarvaiya/real-time-collaboration/issues/174)) ([493e600](https://github.com/giteshsarvaiya/real-time-collaboration/commit/493e600caf952e534c2e55b89f6a5991acaf7f6a))
+* run the automerge-php conformance suite in the official php image ([#86](https://github.com/giteshsarvaiya/real-time-collaboration/issues/86)) ([311c6f6](https://github.com/giteshsarvaiya/real-time-collaboration/commit/311c6f62398662ec7e7d1a2b8f222a13fbacd3e3))
+* split the e2e job into one job per engine ([#124](https://github.com/giteshsarvaiya/real-time-collaboration/issues/124)) ([b0181cc](https://github.com/giteshsarvaiya/real-time-collaboration/commit/b0181cc3b7d6e21cfe86c05c3178bd0890f19899))
+
 ## [0.2.0](https://github.com/WordPress/real-time-collaboration/compare/v0.1.1...v0.2.0) (2026-12-10)
 
 
